@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "fbneo",
+    "nom": "FinalBurn Neo",
+    "famille": "Arcade",
+    "site": "https://github.com/finalburnneo/FBNeo",
+    "depot": "https://github.com/finalburnneo/FBNeo",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Arcade CPS-1/2/3, Neo Geo, Sega, Konami, etc."
+  },
+  {
+    "slug": "mame",
+    "nom": "MAME",
+    "famille": "Arcade",
+    "site": "https://www.mamedev.org/",
+    "depot": "https://github.com/mamedev/mame",
+    "licence": "GPL-2.0+ / BSD-3-Clause (selon les fichiers)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Bornes d'arcade, ordinateurs et consoles historiques"
+  }
+]
